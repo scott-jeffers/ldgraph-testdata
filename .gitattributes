@@ -1,0 +1,4 @@
+# Keep Prism test files byte-exact (no line-ending conversion)
+*.prism binary
+*.pzfx binary
+*.pzf binary

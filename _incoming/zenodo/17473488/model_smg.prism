@@ -1,0 +1,113 @@
+// -----------------------------------------------------------
+// Turn-based SMG for CIA in an AI imaging pipeline (PRISM-games)
+// Attacker: sniff (network), fgsm (adversarial)
+// Defender: do_enc (encryption), do_gate (human-in-the-loop)
+// -----------------------------------------------------------
+
+smg
+
+// ----- Players (map players to module names) -----
+player Attacker
+  attacker
+endplayer
+
+player Defender
+  defender
+endplayer
+
+// ----- Parameters (bind with --const) -----
+const double p_intercept;   // base success prob of network interception w/o enc
+const double enc_eff;       // multiplicative factor in [0,1] when enc_on=1
+const double p_fgsm;        // FGSM missegmentation success probability
+const double p_detect;      // probability gating/detector catches an attack
+const double t_enc;         // latency cost for turning encryption on
+const double t_gate;        // latency for gating
+const double t_audit;       // audit/ops overhead
+
+// ----- Global state -----
+// step: 1 (Defender encryption decision @ transmit)
+//       2 (Attacker sniff decision)
+//       3 (Attacker FGSM decision @ inference)
+//       4 (Defender gate decision -> terminate)
+//       5 (done)
+global step   : [1..5] init 1;
+global turn   : [1..2] init 2;    // 1=Attacker, 2=Defender
+global enc_on : [0..1] init 0;
+global gate_on: [0..1] init 0;
+global a_fgsm : [0..1] init 0;    // attacker chose FGSM?
+global sec    : [0..1] init 0;    // 1=data leak occurred
+global diag   : [0..1] init 0;    // 1=missegmentation occurred
+
+// ----- Labels -----
+label "data_leak"       = (sec=1);
+label "missegmentation" = (diag=1);
+label "done"            = (step=5);
+
+// ===========================================================
+// Defender module: chooses encryption (step 1) and gating (step 4)
+// ===========================================================
+module defender
+  // Choose encryption at transmit (step 1)
+  [do_enc]   (turn=2 & step=1) -> (enc_on'=1) & (turn'=1) & (step'=2);
+  [no_enc]   (turn=2 & step=1) -> (enc_on'=0) & (turn'=1) & (step'=2);
+
+  // Choose gating at inference resolution (step 4)
+  [do_gate]  (turn=2 & step=4) -> (gate_on'=1) & (step'=5);
+  [no_gate]  (turn=2 & step=4) -> (gate_on'=0) & (step'=5);
+endmodule
+
+// ===========================================================
+// Attacker module: chooses sniff (step 2) and FGSM (step 3)
+// ===========================================================
+module attacker
+  // Network sniff decision -> probabilistic outcome applied immediately
+  // Case 1: encryption ON, effective sniff prob = p_intercept * enc_eff
+  [sniff]    (turn=1 & step=2 & enc_on=1) ->
+                (p_intercept*enc_eff): (sec'=1) & (step'=3)
+              + (1 - p_intercept*enc_eff): (step'=3);
+
+  // Case 2: encryption OFF, effective sniff prob = p_intercept
+  [sniff]    (turn=1 & step=2 & enc_on=0) ->
+                p_intercept: (sec'=1) & (step'=3)
+              + (1 - p_intercept): (step'=3);
+
+  [nosniff]  (turn=1 & step=2) -> (step'=3);
+
+  // FGSM decision at inference -> pass turn to Defender gating (step 4)
+  [fgsm]     (turn=1 & step=3) -> (a_fgsm'=1) & (turn'=2) & (step'=4);
+  [nofgsm]   (turn=1 & step=3) -> (a_fgsm'=0) & (turn'=2) & (step'=4);
+endmodule
+
+// ===========================================================
+// Resolver: apply probabilistic effect of FGSM + gating at step=5
+// ===========================================================
+module resolver
+  // FGSM chosen, gate_on=1 → missegmentation with p_fgsm*(1-p_detect)
+  [] (step=5 & a_fgsm=1 & gate_on=1 & diag=0) ->
+       (p_fgsm*(1-p_detect)) : (diag'=1)
+     + (1 - p_fgsm*(1-p_detect)) : (diag'=diag);
+
+  // FGSM chosen, gate_on=0 → missegmentation with p_fgsm
+  [] (step=5 & a_fgsm=1 & gate_on=0 & diag=0) ->
+       p_fgsm : (diag'=1)
+     + (1 - p_fgsm) : (diag'=diag);
+
+  // No FGSM or already missegmented → remain unchanged
+  [] (step=5 & (a_fgsm=0 | diag=1)) -> (diag'=diag);
+endmodule
+
+// ===========================================================
+// Rewards: time and cost (illustrative)
+// ===========================================================
+rewards "time"
+  [do_enc]  true : t_enc;
+  [do_gate] true : t_gate;
+  []        step=5 : t_audit;   // add audit/ops on completion
+endrewards
+
+rewards "cost"
+  [do_enc]  true : 1;           // cost unit for enabling encryption
+  [do_gate] true : 1;           // cost unit for gating
+  []        sec=1 : 5;          // penalty for confidentiality breach
+  []        diag=1 : 5;         // penalty for integrity breach
+endrewards

@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?><GraphPadPrismFile PrismXMLVersion="5.00">
+<Created>
+<OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.4.1.458" Login="root" DateTime="2022-08-12T11:15:04+01:00"></OriginalVersion>
+<MostRecentVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.4.1.458" Login="root" DateTime="2022-09-02T10:39:58+01:00"></MostRecentVersion>
+</Created>
+<InfoSequence>
+</InfoSequence>
+<TableSequence>
+<Ref ID="Table16"></Ref>
+<Ref ID="Table17"></Ref>
+<Ref ID="Table18" Selected="1"></Ref>
+</TableSequence>
+<Table ID="Table16" XFormat="none" YFormat="replicates" Replicates="6" TableType="TwoWay" EVFormat="AsteriskAfterNumber">
+<Title>pThr73-Rab10 / total Rab10</Title>
+<FloatingNote ID="Sticky0" Auto="0" Color="Yellow" Left="305" Top="231" Width="653" Height="423" ScrWidth="1920" ScrHeight="1080" ScrDPI="96">
+<WebLink Flags="0" ToolTip="@help:Column_tables" URL="@help:Column_tables">
+Learn about Column tables
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Arial">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>The three columns define three groups. The subcolumns are labeled for entry of mean, SD and n.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>How to graph these data</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>Look in the navigator to the left and find the Graphs folder. Click on the graph in bold. Prism will present several choices for graphing these data as points or bars.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>Notes</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-If you choose to make a Column graph, but choose to enter preaveraged data (like here), Prism actually makes a Grouped table like you see here. Enter data only on the first row. </Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-Unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by which column each value is entered into. </Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-When you make a graph, you can choose to plot bars or points, and with SD, SEM or 95% CI error bars.</Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-If you have raw data, enter (or import/paste). You can make graphs of mean and SD or SEM directly from raw data entered into a Column table. Only use this kind of table when you only have the mean, n, and SD or SEM and don&apos;t have the raw data. </Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="211">
+<Subcolumn>
+<d>+/+</d>
+<d>+/-</d>
+<d>-/-</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="438" Decimals="8" Subcolumns="6">
+<Title>ctrl</Title>
+<Subcolumn>
+<d>1</d>
+<d>0.64126306</d>
+<d>0.52320626</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.07722413</d>
+<d>0.59432128</d>
+<d>0.56279166</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.1094507</d>
+<d>0.84411758</d>
+<d>0.65808747</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.03004875</d>
+<d>0.84674874</d>
+<d>0.61580355</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.00000001</d>
+<d>0.87063376</d>
+<d>0.57369152</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.97681792</d>
+<d>0.91013774</d>
+<d>0.49990094</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="438" Decimals="8" Subcolumns="6">
+<Title>MLi-2</Title>
+<Subcolumn>
+<d>0.03520167</d>
+<d>0.0240135</d>
+<d>0.02169254</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.03784832</d>
+<d>0.02519699</d>
+<d>0.02614671</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.03103814</d>
+<d>0.03939792</d>
+<d>0.02734705</d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table17" XFormat="none" YFormat="replicates" Replicates="9" TableType="TwoWay" EVFormat="AsteriskAfterNumber">
+<Title>total Rab12</Title>
+<FloatingNote ID="Sticky1" Auto="0" Color="Yellow" Left="305" Top="231" Width="653" Height="423" ScrWidth="1920" ScrHeight="1080" ScrDPI="96">
+<WebLink Flags="0" ToolTip="@help:Column_tables" URL="@help:Column_tables">
+Learn about Column tables
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Arial">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>The three columns define three groups. The subcolumns are labeled for entry of mean, SD and n.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>How to graph these data</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>Look in the navigator to the left and find the Graphs folder. Click on the graph in bold. Prism will present several choices for graphing these data as points or bars.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>Notes</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-If you choose to make a Column graph, but choose to enter preaveraged data (like here), Prism actually makes a Grouped table like you see here. Enter data only on the first row. </Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-Unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by which column each value is entered into. </Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-When you make a graph, you can choose to plot bars or points, and with SD, SEM or 95% CI error bars.</Font>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-If you have raw data, enter (or import/paste). You can make graphs of mean and SD or SEM directly from raw data entered into a Column table. Only use this kind of table when you only have the mean, n, and SD or SEM and don&apos;t have the raw data. </Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="211">
+<Subcolumn>
+<d>+/+</d>
+<d>+/-</d>
+<d>-/-</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="657" Decimals="8" Subcolumns="9">
+<Title></Title>
+<Subcolumn>
+<d>1.00000001</d>
+<d>0.55842314</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.15147572</d>
+<d>0.53627208</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.17048025</d>
+<d>0.53087336</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.32648389</d>
+<d>0.51546699</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.1191309</d>
+<d>0.48991108</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.0439453</d>
+<d>0.47752536</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>1</d>
+<d>0.52537797</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.97324723</d>
+<d>0.49435666</d>
+<d>0</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.89015152</d>
+<d>0.50403226</d>
+<d>0</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table18" XFormat="none" YFormat="replicates" Replicates="6" TableType="TwoWay" EVFormat="AsteriskAfterNumber">
+<Title>pSer72-Rab7A / total Rab7A</Title>
+<FloatingNote ID="Sticky2" Auto="0" Color="Yellow" Left="305" Top="231" Width="653" Height="423" ScrWidth="1920" ScrHeight="1080" ScrDPI="96">
+<WebLink Flags="0" ToolTip="@help:Column_tables" URL="@help:Column_tables">
+Learn about Column tables
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Arial">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>The three columns define three groups. The subcolumns are labeled for entry of mean, SD and n.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>How to graph these data</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR>Look in the navigator to the left and find the Graphs folder. Click on the graph in bold. Prism will present several choices for graphing these data as points or bars.</Font>
+<B><Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>Notes</Font></B>
+<Font Size="11" Color="#000000" Face="Arial"><BR></BR><BR></BR>-If you choose to make a Column graph, but choose to enter preaveraged data (like here), Prism actually makes a Grouped table like you see here. Enter data only on the first row. <BR></BR><BR></BR>-Unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by which column each value is entered into. <BR></BR><BR></BR>-When you make a graph, you can choose to plot bars or points, and with SD, SEM or 95% CI error bars.<BR></BR><BR></BR>-If you have raw data, enter (or import/paste). You can make graphs of mean and SD or SEM directly from raw data entered into a Column table. Only use this kind of table when you only have the mean, n, and SD or SEM and don&apos;t have the raw data. </Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="211">
+<Subcolumn>
+<d>+/+</d>
+<d>+/-</d>
+<d>-/-</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="438" Decimals="8" Subcolumns="6">
+<Title>ctrl</Title>
+<Subcolumn>
+<d>0.99999996</d>
+<d>0.92586203</d>
+<d>1.49913129</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.07923367</d>
+<d>1.21308571</d>
+<d>1.66103136</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.43779486</d>
+<d>2.0698435</d>
+<d>1.65193958</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.345743</d>
+<d>2.22643047</d>
+<d>1.79352828</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.99999997</d>
+<d>1.08707199</d>
+<d>2.37372756</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.09287122</d>
+<d>1.20442374</d>
+<d>2.31090332</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="438" Decimals="8" Subcolumns="6">
+<Title>MLi-2</Title>
+<Subcolumn>
+<d>1.05666202</d>
+<d>1.07970262</d>
+<d>1.39999994</d>
+</Subcolumn>
+<Subcolumn>
+<d>1.00745685</d>
+<d>1.55547102</d>
+<d>1.19024552</d>
+</Subcolumn>
+<Subcolumn>
+<d>0.84166197</d>
+<d>1.02956358</d>
+<d>1.7340815</d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+<Subcolumn>
+<d></d>
+<d></d>
+<d></d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--Analyses, graphs and layouts as compressed binary. Don&apos;t edit this part of the file.-->
+
+<Template dt:dt="bin.base64" xmlns:dt="urn:schemas-microsoft-com:datatypes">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
+5TM4YrhXzuxe+QyOGO6VMzt5BueVhnvlzE4/g/Pvdqj0zuyzrkwM+X3tIgtLdwWV
+fpqgKpTB4+EZQ5cV1szew3+F2Nj9x8UnzxXTKdXEbjb44qJfXyzXIOzLnn3LhyaU
+H9f77ueTrw6usDPp43GhW/p9sGLw/KQll/bt63DAZ/Sua7opphNfDLjaZcrMSV2j
+Km6KWjRu+6mPTnddmZC++ESzA5ZmY4TRmddvN2rpn9m6/ZjOiU1+v93mj60xtvgN
+9VdbRn1ubzxl/O+zdlVpeb76ncCgtQNuDDne7fiRrJ6rllWt8O6gSecnvtj1O2ta
+9Tl/Vbo7ZX7dmL8bB808FGrc+GuPvgEL5qMzHxpMm/883zjw/COb++8altXtcIsN
+lpigmV1T/769tILhcVP35AmfC4sPb0tsXWdymZ+v77lxcfPqC9/7hDQIK38+qGdi
+lc+Es/svb9iR1W9EZtmz0f9uufjInYAnz780dcGlTNv4pdurdb/7V5s993+4MXJq
+yvq6NxIqz3n/2rvmyZtjmvR9eHLblzaPCtk39q0mQ26c+Pa5jgvWpc7q77tzx0+X
+qrWKbn23+uz3klvtrz5/UKPTYbWvrzpd98iesCn2y5W27m366jehLZrH7thiSbOX
+G/JE7efnX5jqV/lwzPUZT34w5pMJy16IC371YOyX5x65ELZuedBg666F9QZGo1Tr
+Hxef3Pn0Pz9l73m5dZVP270bMTg0+NrOmeGVh77XaFBW9CeDRo7bdiur59trn/N/
+unrtH9JTlrVbO69G1ODAeusXZq6w3bm7N2L84ag6W5ouG1jp2x3v722R/t8bDcsN
+Pdes4rlBvVYf+H51hznHPhw3bvatMZHbRyxG259dfHzT10seG7di2tE9wYssXUY2
+O/r2rf7Jz6/u+Ma6uP9NfDH9vUS/XUvP/3hy+/neiRuaT35q09pj7x87iKqcv1d3
+YHTlgX13zfnkJvpl1uE6V7Ma9Vy6fGPE2NhlZdediy63OzA4tlNmxKVmjx7/40Cb
+U28Fp0Qu/7nPr+9lv3u31oJJlQ+9evT9RL9fF06a3Tk7KLxcWMP+tpSEstaydhiT
+HkEB0ge5la1cIpEB1RWHqebizPyaPE5DrATLKdXVvRbgBvARAPxSTtqDC+9FW9VU
+VfKTDq3RRaJj4gJHLy5rA0VPXhYE9CYimygin+XoRTEJRcrvvhnyThg6VBOfiBgO
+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
+tWGw+tg81ygWPB5sCl84pEVhuHctYinDlTuxalvYPNcoFjwebApfOKRFYbhXLmLB
+cHaIpbKqPNcoFjwebApfOKSFZrg8s4PhZBHb+eh8C6uPzXONYsHjkSxxIRxST8/s
+c46uzuywXVnEguFeuYgFw71yEQuGgw4yl7P62DzXKBY8HkhZfrrM0109r1Dppwmq
+Qhk8Hp4xdBk7wrK8BYX16KaAt6iDWZy8RNQNKVqhD4ztcrj0vlLSdPtPH6w/8KP0
+Lg1r+JGWZ0uv4R9l7TX3X/ML1/CHr2aXXsM/HdBhd43fTlh6+C8S8H63s8XUXBnB
+frf9uqd+G2Ea1+933fQ+/9VN+6yadeejbXZ+VGfZ3D7dj3TY3XP+lkvDK5366r9t
+D5azvJD52ZP3p58wXRq5Y8Lsb99ZMm9s/9q9Xwm/+esyy4ll6zIOP3+lfvW3n7W2
+H9Xyj5Dfb0+9uabBsGc+rd46IvW5ln7ZN0/uvRRcfc7Ce/bnGta9PWTpu2dGXA/q
+3vbmy0eqRv8ztUNi+v5W9V9OChn8w/5TCzJGNBw556npp99c3HHRB/7mj+ej6FVr
+H19xLDr54zvtaixcfjv76fRKc5Z+//r/VfedoRsRVrnKpheGj7pUr/vXv33WoHK/
+XwcPaJtSZuur61vWtzSY+P3Zuq+/8m9274P/tpzY5eCRLfVCnln++qOfNh1/9dma
+2x7960b02fuxFbNTX9x5au1COFpEj4w+06ns3vI3qgx4dtXZrG9XzP20xcTDL+wa
+Xf76pMv9q/kOyYob/vNPf7W7NHpqmWcevVvzyKCtB/a+8OLypbPCmt8aeir59z2P
++KNnh+8e/fDMSs1ntnv8m0v3wh/ZnWSu+dCR/hee01f+36dBW39eFzW4RUrDhtO/
+/M765bkLF+cdWh6002dyp+SsC7orMZ1jMj/Tbz0R8E7bchPvrtuUtq1Gr2v3hpsX
+T3mn6aBRUyfeiTv+3ZnETe1Xzmwxbcb+lgcnTgntOOPktuw3V+x96IxlxHcx9xsu
+fLd8g1Fbmg4YaHhnXN/XJv75+U/x7+yv+3rFd8r3tn041nYqNDw1se/ct+ZetR30
+WbFkwewqtiOR/60yv9djWw6esp16qNYb1/43tPKE/3yVUOf4mOHdY28kv/vxG9GV
+tz4xufel3tsWlO+yd/DewcHffPbbW0d/3PTckg/Hr5saYh+7cMqZE90WBmY1eCmq
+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
+klDWqrdb2a6bD+is/w8AAP//AwCYnvno</Template></GraphPadPrismFile>

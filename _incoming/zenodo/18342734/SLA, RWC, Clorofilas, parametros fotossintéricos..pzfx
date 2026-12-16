@@ -1,0 +1,1076 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GraphPadPrismFile xmlns="http://graphpad.com/prism/Prism.htm" PrismXMLVersion="5.00">
+<Created>
+<OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="8.0.2.263" Login="denny" DateTime="2025-11-05T11:48:13-03:00"/>
+</Created>
+<InfoSequence>
+</InfoSequence>
+<TableSequence>
+
+<Ref ID="Table12"/>
+<Ref ID="Table10"/>
+<Ref ID="Table11"/>
+<Ref ID="Table14"/>
+<Ref ID="Table16"/>
+<Ref ID="Table19"/>
+<Ref ID="Table22"/>
+<Ref ID="Table24"/>
+<Ref ID="Table26" Selected="1"/>
+<Ref ID="Table29"/>
+<Ref ID="Table32"/>
+</TableSequence>
+<Table ID="Table12" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>SLA</Title>
+<FloatingNote ID="Sticky29" Auto="0" Color="Yellow" Left="728" Top="750" Width="211" Height="973" ScrWidth="3072" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>104,62</d>
+<d/>
+<d>98,834</d>
+<d>111,87</d>
+<d>98,559</d>
+<d>72,238</d>
+<d>97,383</d>
+<d>65,418</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>64,335</d>
+<d>56,87</d>
+<d>53,67</d>
+<d>61,376</d>
+<d>56,567</d>
+<d>71,088</d>
+<d>64,652</d>
+<d>52,591</d>
+<d>54,197</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table10" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>RWC sem outiliers</Title>
+<FloatingNote ID="Sticky30" Auto="0" Color="Yellow" Left="728" Top="750" Width="211" Height="973" ScrWidth="1536" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d/>
+<d>83,16498</d>
+<d>77,65363</d>
+<d>71,42857</d>
+<d>80,44693</d>
+<d>71,65992</d>
+<d>55,94714</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>54,88722</d>
+<d>42,85714</d>
+<d>55,97484</d>
+<d>53,27103</d>
+<d>63,48315</d>
+<d>64,91228</d>
+<d/>
+<d>65,73209</d>
+<d/>
+<d>34,78261</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table11" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>Clorofila total</Title>
+<FloatingNote ID="Sticky31" Auto="0" Color="Yellow" Left="728" Top="750" Width="211" Height="973" ScrWidth="3072" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>78,976125</d>
+<d>96,142375</d>
+<d>55,002</d>
+<d>58,830375</d>
+<d>51,5665</d>
+<d>51,847875</d>
+<d>43,95</d>
+<d>107,3295</d>
+<d>103,659</d>
+<d>89,773</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>48,412</d>
+<d>60,84125</d>
+<d>88,785875</d>
+<d>81,340875</d>
+<d>49,6305</d>
+<d>43,25325</d>
+<d>66,435875</d>
+<d>58,263125</d>
+<d>48,797125</d>
+<d>87,66325</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table14" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>SWC</Title>
+<FloatingNote ID="Sticky32" Auto="0" Color="Yellow" Left="728" Top="750" Width="211" Height="973" ScrWidth="3072" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>1,720588</d>
+<d>1,941176</d>
+<d>1,682927</d>
+<d>1,772277</d>
+<d>2,795181</d>
+<d>1,666667</d>
+<d>2,521127</d>
+<d>1,727273</d>
+<d>1,845528</d>
+<d>2,031915</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>2,058824</d>
+<d>2,092105</d>
+<d>1,465753</d>
+<d>1,745098</d>
+<d>1,727273</d>
+<d>1,374429</d>
+<d>1,899408</d>
+<d>2,222222</d>
+<d>2,555556</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table16" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>dif.clo.ab</Title>
+<FloatingNote ID="Sticky33" Auto="0" Color="Yellow" Left="1690" Top="760" Width="211" Height="973" ScrWidth="3072" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>2,691683</d>
+<d>2,910598</d>
+<d>2,706999</d>
+<d>1,712395</d>
+<d>2,442639</d>
+<d>2,916286</d>
+<d>3,402075</d>
+<d>2,918052</d>
+<d>2,501967</d>
+<d>2,304162</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>2,859754</d>
+<d>3,184124</d>
+<d>2,626862</d>
+<d/>
+<d>2,014601</d>
+<d>2,608602</d>
+<d>2,827055</d>
+<d>2,638969</d>
+<d>2,57427</d>
+<d>2,487399</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table19" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>clorofila total /carotenoides</Title>
+<FloatingNote ID="Sticky34" Auto="0" Color="Yellow" Left="845" Top="450" Width="233" Height="885" ScrWidth="3072" ScrHeight="864" ScrDPI="120">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>9,42146</d>
+<d>4,995144</d>
+<d>7,761537</d>
+<d>3,832519</d>
+<d>5,699857</d>
+<d>4,651501</d>
+<d>10,93749</d>
+<d>6,962201</d>
+<d>9,307765</d>
+<d>5,889361</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="104" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>4,916233</d>
+<d>5,622618</d>
+<d>8,463209</d>
+<d>5,982071</d>
+<d>4,064079</d>
+<d>5,266166</d>
+<d>5,381239</d>
+<d>5,667537</d>
+<d>6,06845</d>
+<d>10,27259</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table22" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>Rfd</Title>
+<FloatingNote ID="Sticky35" Auto="0" Color="Yellow" Left="845" Top="450" Width="278" Height="1040" ScrWidth="2560" ScrHeight="720" ScrDPI="144">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>2,427</d>
+<d>2,5085</d>
+<d>2,471</d>
+<d>2,7735</d>
+<d>2,45</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>3,334</d>
+<d>3,059</d>
+<d>3,0845</d>
+<d>2,6985</d>
+<d>2,6025</d>
+<d>3,1835</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table24" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>Npq</Title>
+<FloatingNote ID="Sticky36" Auto="0" Color="Yellow" Left="845" Top="450" Width="278" Height="1040" ScrWidth="2560" ScrHeight="720" ScrDPI="144">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>1,607</d>
+<d>1,381</d>
+<d>1,8125</d>
+<d>1,834</d>
+<d>1,1375</d>
+<d>1,469</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>2,17</d>
+<d>1,6645</d>
+<d>1,9155</d>
+<d>1,8235</d>
+<d/>
+<d>2,053</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table26" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>(ФPSII)</Title>
+<FloatingNote ID="Sticky37" Auto="0" Color="Yellow" Left="845" Top="450" Width="325" Height="884" ScrWidth="2560" ScrHeight="720" ScrDPI="144">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>0,8295</d>
+<d>0,7995</d>
+<d>0,767</d>
+<d>0,771</d>
+<d>0,774</d>
+<d/>
+<d>0,802</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>0,788</d>
+<d>0,747</d>
+<d>0,7775</d>
+<d>0,7395</d>
+<d/>
+<d>0,7705</d>
+<d>0,7745</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table29" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>FvFm</Title>
+<FloatingNote ID="Sticky38" Auto="0" Color="Yellow" Left="845" Top="450" Width="275" Height="1066" ScrWidth="2560" ScrHeight="720" ScrDPI="144">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>0,668</d>
+<d>0,5975</d>
+<d>0,6085</d>
+<d>0,5445</d>
+<d>0,5795</d>
+<d>0,5435</d>
+<d>0,6415</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="114" Decimals="6" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>0,57</d>
+<d>0,5625</d>
+<d>0,577</d>
+<d>0,5465</d>
+<d>0,509</d>
+<d/>
+<d>0,5705</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table32" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>Carotenoides</Title>
+<FloatingNote ID="Sticky39" Auto="0" Color="Yellow" Left="845" Top="450" Width="275" Height="1066" ScrWidth="2560" ScrHeight="720" ScrDPI="144">
+<WebLink Flags="0" ToolTip="@help:stat_howto_ttestunpaired" URL="@help:stat_howto_ttestunpaired">
+Step-by-step instructions for performing an unpaired t test
+</WebLink>
+
+<B><Font Size="11" Color="#000000" Face="Verdana">How the data are organized</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>The two columns define two groups. Note that, unlike many statistics programs, Prism does not define groups using a grouping variable. Instead, the groups are defined by columns. </Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>The goals</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>- To determine if the differences between the two group means</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>   is greater than you'd expect to see by chance.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/>- </Font></B>
+<Font Size="11" Color="#000000" Face="Verdana">To determine the 95% confidence interval for the difference</Font>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>  between the two means.</Font>
+<B><Font Size="11" Color="#000000" Face="Verdana"><BR/><BR/>How to perform an unpaired t test</Font></B>
+<Font Size="11" Color="#000000" Face="Verdana"><BR/>Click  Analyze, choose t test from the list of column analyses, then choose an unpaired t test on the dialog. Click the link below for detailed instructions.</Font>
+</FloatingNote>
+
+<YColumn Width="125" Decimals="8" Subcolumns="1">
+<Title>Edge</Title>
+<Subcolumn>
+<d>22,98153697</d>
+<d>30,81042676</d>
+<d>18,39067832</d>
+<d>24,260111</d>
+<d>19,49230412</d>
+<d>15,95765947</d>
+<d>24,21588519</d>
+<d>30,50108999</d>
+<d>16,51336774</d>
+<d>20,78338312</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="125" Decimals="8" Subcolumns="1">
+<Title>Interior</Title>
+<Subcolumn>
+<d>22,08327361</d>
+<d>21,40980544</d>
+<d>27,74988557</d>
+<d>24,92242959</d>
+<d>16,76208715</d>
+<d>25,19557779</d>
+<d>20,97989431</d>
+<d>16,41044536</d>
+<d>17,41571714</d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--Analyses, graphs and layouts as compressed binary. Don't edit this part of the file.-->
+
+<Template xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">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
+lG4g7tfkd4NolUyXrS6JHK4aoOulHhHZVxWlS1UHsxsMx0UvC0eol9oVkuZP4pvaDbT47rEN
+ukHq1YbXcp7yvd+FbfrYUoDbs6RNdANJ07qBJ+jAjX+t3Q327NkXQt1AhSYoYiLJ7GlTjIhk
+Zk8SktmTakI3oPxoxBPwqB+D839B7QqNkUy8sdHdgLEd3H86Xe2cB/WZg+hniGOtjzBeK2JT
+6IM106poy2SXooS2TBbhciWWCQmDN8QE1jLxr2wTWqFspejf8jx1rCZX84e8Sq3S9NF0UaxV
+X1BrsHWRFNb4sk3yY7+UDbfPJfjxN6ldYX8NE99f09iydfXtPg2mde7peZahs3Q6oyH00y27
+xowT6/B3C+jRjFt5Da4lm4YL6aEVn9VzV8bSm4kb7jCIQ/3d7BGm/iLouj6YQsqagZHJzrV4
+1pon8LkCzcd/Bzepjl25e6vjHOXMyNdUGVGVypWRD6u6R9Uqd0TeqQqLctWxrFF17Pt9hFKc
+UQzOf4/KFdZHMfH1US1dxxcQU8df4UOojovoOla41THxUk8rNjnMRuF61dElfyo+OPXqyt1b
+vT4rq9c+L5dGnJR9pd0s/zz8e9kV7RL5m+Hk3eEmjIv4z7NYEWkEE9bjVfXzcldI4k/i+M/D
+mfArHL9Z7gpJ/Pc4/k02vILjl8hdIYkXqley5aJp9Spj+26USN8tpusVP/saV72SkiBdd0C/
+gZ4Vq/LosApatdbosM9EyHV7I4+En4gYqFsRuTv8fESmriKyLpzXYQc0qsMO2IsNAjl+BBIe
+wfk8E+EKSfwKHD+QDXfj+BMRrpDEV+D4TDYkepyPcIWZOuGKvVvT1Irdy3bYl0U67GS2YqX1
+7hU7PVGgxzbsqwpatcBWrCt3bxW7RnZRvUN+SXNAFqOxyz/Q1MsSNDPlL9OzXuN7LLNQQOgG
+L+EBrGgMzt8id4Vva5h4Evq6PrAjMUIuq5ypyil0VYa59VEywg7Iwv2TorOViUyoXAWq2NsH
+u1deUyzRPK0s1fZVPqTZoBylHa58XmNX9tc2vfLIq7T3eQn74owewpV0Fy/Ua5l4Evq6PtiV
+N5WuPAmS8iqP5GSIoy1ebmHM74GBqzRXbt4qbYqqWqtST9ctVd2n/Uo1TLdF9aT2XdWNuqZX
+mhmfbJCIh0vxo92HK+c0L0zVMfEk9HV9sCttGltpyKPSSlu/0mL0tfQ23nWSO+jBexDKQuYH
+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
+SPRN5+nT0kcHFCyevq7IxdOXzV5NGF9yeOfuPH38VFcFePhyfHzvjaePaBONmsrTt5x+ojJc
+d0Y2h+N9Pvl1xbww/ZJz/RNVT2r0XH0MTSaidX7mWPZW0DlUoLmosok8fSvpHExoHpoPPH1e
+BHj63AV4+oCnD3j6AtWWgKcPePqa15YYPp2yBjZH83j6hJ9VSHzx9GV78PTltBRPH2N+utMO
+lYuaSe2KoM4IxVBHm8+eZvYfT/zwQX5pgVeePuaav2dw13Jh0JnZgkVJNtfr2qHdENRVQjHU
+0StC4ZVjO+PpmxfQ1hCyPH3z23sxMDx9Wp6BGSyevjr5FfUL6n2Rf5JTmi3q2kjg6RMSPk/f
+pzqGpw+FMzx9Z3XB5+lD4Qw/Hxc2l6evK757tl88fZyL8MvHdr1OJSg8ePqu1bqHDPziIihD
+NEFZmAdBmbbBXRpLUIZ88/S538QXT5+nSoEmKMMF5HnebJ4+bnhoHZ6+JzUMT98xDcPT96Im
++Dx9xzQMPx8XNpenLxrfPccvnr7CF3uu/ea4zOkpd+fpc8EJ1wS7gSRI3cAPnj7/u4GkBboB
+/n/Y47zZPH2t1w1UaIIiJpLMngw/X22ki6cvmFxyLc3TV9YqPH11LE/fn1qMp28CLsNKPLTs
+4oUlkUx8SZDKtqJVePo6KvPUP6tyNSnKKvVxVR/NBOVa9Usq4OnjCEmWibC2MbsK2jIb38zI
+11QZUZXKlZEPq7pH1Sp3RN6pCotqL2x8F3yw8S0PUTa+Y7Iy3TH57PCLsjt1T8rTw3Xyh3X3
+yXuH89j4qEax8VHHsCKz8fUkLMNKHJO7QhJ/Ecens+GdOP5JuSsk8Toc9mbDh3H8fbyQxAeW
+ja8P21/jRfrrCrpuGlJ20Z01CfEJ9zwrlU+4J2H3dxIVWraCgV7PO73eylCl15ui+p9arv5Q
+s1QVoTmtelqzRdVf83fVjmbQ6xFSLrmXkJB6RWgYki8ufEbDxJPQ1/XBJvu6o+0ztF1T3Kh7
+RqkI76vM1G1U/kc3XDldV6N8W9f0SiP0d2lS8ZDQ55FedRcv/ErHxJPQ1/XBrrRVIgxtpcDQ
+BgxgbUygfkBAQBojwNAGAhI4AYY2SANpIA0wtEEaSAMMbZAG0gBDGwjI9bbOA4Y2EJBA9SJg
+aAMBaW4vAoY2EJCmScsytF1mGdrO4nBWV4ah7Z0JR/Sd65STom9bpXg95mf53bdvfTN/3Nr7
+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</Template></GraphPadPrismFile>
