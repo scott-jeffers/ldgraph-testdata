@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="#"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:dt="urn:schemas-microsoft-com:datatypes" xmlns:ps="http://graphpad.com/prism/Prism.htm" version="1.0">
+	<!--
+	XML style sheet template for formatting data and info tables from GraphPad Prism 8.0.
+	Copyright 1992-2022 GraphPad Software, LLC
+-->
+	<xsl:output method="html" version="4.0" omit-xml-declaration="yes"/>
+	<GraphPadPrismFile xmlns="http://graphpad.com/prism/Prism.htm" PrismXMLVersion="5.00">
+<Created>
+<MostRecentVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.5.0.730" Login="b9058817" DateTime="2023-02-14T09:00:11+00:00"/>
+</Created>
+<InfoSequence>
+<Ref ID="Info0" Selected="1"/>
+</InfoSequence>
+<Info ID="Info0">
+<Title>Project info 1</Title>
+<Notes/>
+<Constant><Name>Experiment Date</Name><Value>2023-01-16</Value></Constant>
+<Constant><Name>Experiment ID</Name><Value/></Constant>
+<Constant><Name>Notebook ID</Name><Value/></Constant>
+<Constant><Name>Project</Name><Value/></Constant>
+<Constant><Name>Experimenter</Name><Value/></Constant>
+<Constant><Name>Protocol</Name><Value/></Constant>
+</Info>
+
+<TableSequence>
+<Ref ID="Table6" Selected="1"/>
+</TableSequence>
+<Table ID="Table6" XFormat="none" YFormat="replicates" Replicates="1" TableType="TwoWay" EVFormat="AsteriskAfterNumber">
+<Title>figure 3c</Title>
+<RowTitlesColumn Width="117">
+<Subcolumn>
+<d>Donor 1 Batch 1</d>
+<d>Donor 2 Batch 1</d>
+<d>Donor 3 Batch 1</d>
+<d>Donor 1 Batch 2</d>
+<d>Donor 2 Batch 2</d>
+<d>Donor 3 Batch 2</d>
+<d>Donor 1 Batch 3</d>
+<d>Donor 2 Batch 3</d>
+<d>Donor 3 Batch 3</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="81" Decimals="0" Subcolumns="1">
+<Title>- </Title>
+<Subcolumn>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="81" Decimals="5" Subcolumns="1">
+<Title>+ LPS</Title>
+<Subcolumn>
+<d>1107</d>
+<d>1173.077</d>
+<d>989.2857</d>
+<d>1087.714</d>
+<d>1165.385</d>
+<d>864.2857</d>
+<d>1263.429</d>
+<d>1457.692</d>
+<d>957.1429</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="81" Decimals="5" Subcolumns="1">
+<Title>Native</Title>
+<Subcolumn>
+<d>1394.857</d>
+<d>454.6154</d>
+<d>2007.143</d>
+<d>1406.286</d>
+<d>318.4615</d>
+<d>247.8571</d>
+<d>1347</d>
+<d>312.3077</d>
+<d>121.4286</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="81" Decimals="5" Subcolumns="1">
+<Title>180C</Title>
+<Subcolumn>
+<d>743.4286</d>
+<d>747.6923</d>
+<d>302.1429</d>
+<d>827.7143</d>
+<d>536.9231</d>
+<d>372.1429</d>
+<d>787.7143</d>
+<d>745.3846</d>
+<d>410.7143</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="81" Decimals="5" Subcolumns="1">
+<Title>NaOH</Title>
+<Subcolumn>
+<d>73.42857</d>
+<d>237.6923</d>
+<d>90</d>
+<d>0</d>
+<d>84.61538</d>
+<d>0</d>
+<d>114.1429</d>
+<d>112.3077</d>
+<d>127.8571</d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--Analyses, graphs and layouts as compressed binary. Don't edit this part of the file.-->
+
+<Template dt:dt="bin.base64">eNrs3QdcE9cDB/DLJSQhgKGAira1iIPlQK2oFSUKteJARNy2MkRFGQoobqkDV7WOaofiqHuP
+Ku5WW0ddte5Bi7PWWW1ddcH/3o3kfkkIS+3fcO/jeXxzI/fevXf37nLvXWhgs2YfhTV5X5Zm
+T1HUVNlUGc3834PqRC+gejOf7KApCGPkFGXD/01XZQZmegyVQBU0fEQ1Nfs5nRbuQVEKilt7
+L378QEZRSmacywSaH5O5ZfxS4rGyEN8mBSlIQQpSkIIUpCAFKUhBClKQghReTaClJJCCFKQg
+BSlIQQpSkIIUpCAFKUhBClKQghSkIAUpSOGlhKsKipKzz8Dddqaon8tRVJicolopCrMO8sjd
+PUpG2XBP2ymoOQVccM5/FGllGvmpQU2pRA//NUmKjYyzsExlZigl8lTuyUI5LXPn10M+oKl2
+g+OjEi2syIMZnM2ux4lfD80OHWMTevVghmQL2/OO2fXQ/Hrk7AfhsfExyW4hMaluYYnxkaaP
+YVZiBgeL28PlhQ4xST0iEyItxsvRYvpwD4UGRsbFRiXFWlzPWxbXwz3GqWsdG52UmJzYM8Wt
+c2TzGJMVejOD1uJ6VOwHzWPiBsakxEZHFjDvTJWJ8pFuOJs6uczOGMH+RR54/YLJWfqCkctJ
+BqJBcpCC1yRKKIMzqZMqwzJF31oM0oOvUpCCFKQgBSm8/kBOzLP15/h91EBaqLFJQQqvM9A6
+NXs9pKRsKQ0z7hnba0BSjFudaEbVZKYXhIpROn0zq5IeSDJU4+vYijQdZUf58k+xkZS058dy
+thbPDW2l4f96cOOvDNua2dvk+syTu8VBuS1QUTl8KVDzU92YEgQhiJkSZAvHfDJUE81Croqn
+UJ34Twcwwwt+rRp+Djk/kG/TiNaUR37M1YqWkbO50FU0hxBPMqduJLn2dxVdeZP16vpxOZd8
+HzdVxsebnTpAR7Xgl+CmkgzvledUOX8tLkwNhKnksOJjNJX8rU3zN0onsr3kyj+GMjT2JLPa
+m0lTEmy5NHIUtfq8z96gkPM3KoSbJ59Tofwur8avWpy4dB6JbZ/fhTf/NOt0/Sk+k0phN8sQ
+tEJk+YEsUYH/m2xldf5vsgZ//m+SXVryf5OYdeH/Jtsfy/9NsuMg/m+yq7U6Ljk9LCSnjF9O
+k2dyslvkZiZBaT5BHfNNUFpUBoyDpkAJKtNHxrNYkSFz+7i1Cm1XrPjYvMT4eBUrPmTrQiJT
+YgfGFCtCypcYIe9iRYgkba36voHFio7iJUbHp9jRCYls0/z/IDoT+L++1h+Z1HwFUMVsaEVm
+HJqU2CcmOsUtNqFnolstt7jY5BS3xJ5u0YkJySmRCSnJfL3wupwbhLCIpqR6oZl64SJmMK0X
+2vMH+WDRINW//n8Hii+UwQWoF4pLQX92kJn9zLheWFf4YCTNmqsXCoeAXD4YVz2EeqF9HocG
+haheKA5/stvdm48fp1hQH1BfUBwoHpQASgT1A/UHJYGSQSmgAaCBoFTQINBg0BDQUNAw0HDQ
+CNBIUBroU9Ao0GjQGNBYUDpoHGg8aAJoImgS6DPQZNAU0OegqaBpoOmgGaAvQDNBs0Bfgr4C
+fQ36BjQbNAeUAZoLmgeaD1oA+ha0ELQItBi0BLQUtAy0HLQCtBK0CrQatAa0FrQOtB60AfQd
+aCNoEygTtBm0BbQVtA20HbQDtBP0PegH0C7QbtCPoJ9Ae0B7QftA+0E/gw6ADoIOgQ6DjoB+
+AR0F/Qo6BjoOOgE6CToFOg06AzoLOgc6D8oC/Qb6HZQNugC6CLoEugy6AroK+gN0DfQn6Dro
+Bugm6BboNugO6C/QXdA90N+gf0D3QQ9AD0GPQI9B/4KegJ6CnoGeg16AckC5IFIFMUgGokFy
+kAJkA1KCVCA1yBakAdmB7EEOoFIgLcgR9BbICeQMcgGVBpUBlQW5gsqByoPeBr0DehdUAfQe
+yA1UEeQOqgSqDKoCqgryAHmCvEDeIB9QNVB1UA1QTZAvqBaoNqgO6H1QXZAfqB6oPqgB6ANQ
+Q5A/qBGoMSgApAM1ATUFBYKCQB+CmoE+AjUHBYNagFqCWoFag0JAbUChoLagMFA7UDioPagD
+qCOoE6gzqAuoK6gb6GPQJ6DuoAhQJCgKFA3qAYoB9QT1AvUGxYL6gPqC4kDxoARQIqgfqD8o
+CZQMSgENAA0EpYIGgQaDhoCGgoaBhoNGgEaC0kCfgkaBRoPGgMaC0kHjQONBE0ATQZNAn4Em
+g6aAPgdNBU0DTQfNAH0BmgmaBfoS9BXoa9A3oNmgOaAM0FzQPNB80ALQt6CFoEWgxaAloKWg
+ZaDloBWglaBVoNWgNaC1oHWg9aANoO9AG0GbQJmgzaAtoK2gbaDtoB2gnaDvQT+AdoF2g34E
+/QTaA9oL2gfaD/oZdAB0EHQIdBh0BPQL6CjoV9Ax0HHQCdBJ0CnQadAZ0FnQOdB5UBboN9Dv
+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
+i7pq7kWKxvlTpeTrfyrz9c8MJfcYd3819wJH4/w5kl++ndp8/bOKknu97RMV9zJDk/qnkns9
+Mfn+4Wbqn2T9pD04Wf8Ei8dPh1eSP111aWwb8PGyT9m08aaaUnHMhaiCX3IU5aa0fPe+IO2T
+xI/xkadmyI/e5HdQ8oMPMRlfv35d/0TNmzKPNQZp/0hBClIoTLidpuDPVHfYThSFu3HvCz+f
+S0EKUihwuEM5KvA35lwrPDtL80jzSPMUfB7DuZUWnVullJLmkeYpSimSS6VImkeap5ilSCFd
+50lBCkW8zhNKkY1UiqQghWKWIqVUiqQghWKWIpVUiqQghSKF27o03Wj9UyiGvvYX6tukcXf0
+F7HvBjD3tAxnXRPDHMI7FYTAPaOyS7eG2mLHzU+eE3lCPvxXxvaxzv5iYNT6UvwdJs9sWJrZ
+0jzmHgwRT7PhN0pBWX6IpNiBj7ispEacLmkRp/mIyy3ERfa6I06/xogrSmrEbUpqxJUW4kJb
+c8RVJTXi6pIWceF0JnyHrMScxwsYXm/ERZ9LEX/Jgau9a4xq757GWx4xMci6M3+raToh4uKz
+d+q306034j7jypwLCZ+uj7j4WB4clmq9EWc71Lw5RUfzERfX3s89GhdktXW5iD9+dc/KmaqP
+uLj2HrZqmvVG/MzCfo0m1p2uj7i49h7s1Ml6Iy70HStEXFx733YnI8hq63L3lu5ruXnnDH3E
+xbX3Kn6Z1htxoZdgIeLi2nuV4ETrjfjB8N3LKt+YrD+diWvvmw5Ost7T2fhGg+Z2GMxUYKTa
+e4msvdsZ1d69jLYovusa683865J6T4s/NFMnRFx89t4bciXQaiPeYd7K1Wdjh+kjLj6Wz7j6
+1Hr3uNDXN81HXFx79ziw1nrrcvPL1/y98pOZ+oiLa+9ODecFWm3EV/x9vHXUn8n6iItr732z
+Uq034udXPe0W/yxBH3G49x6xLMi678TaG7K6uPYe7TEn0GojvvLoqQ63xxiyurj23j/rn6ZW
+G3HhTQ7C6Uxcew+Ibme9p7OmR3ue6hU3Uaq9l9Dau71R7d3baIsSshpYb+ZPr396b3zDcToh
+4uKzd5vbH1jxvXfXmScnfGyIuPhY3tLpS+u9bBFeS0LzERfX3jffCbHe2rvwHhYh4uLau0tD
+pfVGPG2zblTU/jR9xG0gq2+z3to7m9WbpuojroSsHmS9tXc2q2eM10dcXHvP6PSB9Ua8va/3
+cueW4/QRF9feE7oesd7LFvY8vnKw/nQmrr3XdXC13vP4JPdpC5fIRku19xJae3cwqr37mNTe
+pze12sz/YtTv6+K7humEiIvP3g3Xx1tvJVZ4cZgQcTyWb7TePc5V6DqwJzgfqoQ+9+5jVHt3
+bri8qdVGvM7SQ1FRHu31e9ympO5xce3dO/iq9d6JbbVE06zKhG76PS6uvU/KuGi9EV/ZuGPX
+9c6GiItr76czc6034hs7P9x6/lF3/elMXHv3Wb3Nek9nN6aP6bi4fUep9l7iIh6mDmfqLl0G
+RsYFMeOZQyhq0Pk7Gd3bnAh1HXdUt8O3vO/9mr3dN4+Qzdg7e3KDqB/d33J62OdWJj1gcZWP
+9072SXjumN3/0szuPzWsueNyV9eAwEYfd72+7bvMw+Pd2jiHDTl9ocG4x8NHLD3SMqnDhTOH
+G1Tcs1ReccXHw/u1zMlJGr7pt3pDJm+40nv0ih0Laoxcc0h7rddYz8efyQc7/dHpWc1a2X+l
+Pm2lyCizMKTegzthB049S8jyi/e4uc0t4Puq6eM6nlkdMuDQuuf3be54H6si27JBpj46ouPj
+q61v+WzqEn3q2KOBLRZ3SM266Tn0vn+boBWXlx+8vqrcrMZ/bf0zskevqGmtQ+KihsaNSn2+
+oFXW8OgtDW9lRm7VjNzsN3r9NaecnO8dN5Z1utP9p0ezJ6x6lhy698WqO/N6jfKvrr1/9eiI
++vfPr+nq3f79pVGPfTJPHMsI7txwwn35h6rq1bs+br46q3arOu22Lzp+bfZfzmM3xnedlT2w
+tW3wkhFtF+devN1m6cl39/8y937g2Nod54TXyj7RrWPqqlarNZ9lR2yOmS1z9TlR2eu62/C4
+CJsOxv9eDF2X07Z9xcUDPxwgvx/ZeK7LLs0qo3/h9ZYlRJidsqtFPgsd3j+D7vRpafz38GB4
+vaiG03859Mzvk/Dum7IPPfg8sdnT5AaeSb+FuDSYW4a+6z/lUYiD+4ZLpVo1sguqOffkgi1V
+65Rr4VH11IyP/JcHR3YJu7J9Zw2vjTcalJu39ofgOM/WyYf3rE6c9N2X1YZkB0ya65I9tWzi
+hSc1+pzctLNPtSkXmmra5LjnLhk2aXO9zF795h/Zml5j8oqkavM85NnvzlyyZmT2z/t2L/12
+4+K7vsd/e+/U1brN3b8aXGZH8O7Dgc02lol0jktK8GvwwdNRrdfZ+gVvPrDAnxnvrrrcr0Hj
+xvuqnlXMXpS16FxcToDf1hQbx7vupXXjsxdPmvuV35C/m0yocKzSkKDEbddfXFzeP73jCZvB
+f5/P2RK7Zcn3PR/s+yT02aXHd6s3kwfVe/w8t2nm9smt5oa3yH32rHy7H9pPi6zdKv2Ab7mq
+P/X4d06dOVtyHBadmVSxS0xCDydd/TSunbgtRV6pGpqU2CcmOsUtNqFnolstSsO+Qy6MKXSt
+FPkfGkpgIO+PYNNI/1MR+847cjYWOt3kQg3+NQ1yqi+/WAK56cy+fqFQP0Xp4tm39Kn4gQ26
+h4MbeZ2TxTsKXQcksN/24aB+MUmx8TEJKW5BkSkxVCLb8L+WX82atX1r16G42WXs7KVw9uAg
+ZmY2VtxMNDsTuXUSkpgSE5WY2NdkFjk7i9qQh3Cygp3sAF8Tk4Tz2LDz2HKrSEmMTozD6Up2
+OvsB//lEqjKl7/A4gAxHDh9ubC7dDN0q1NfJ03SU6YuyCxtkuv8BAAD//wMA80ecbA==</Template></GraphPadPrismFile>
+	<xsl:template match="ps:Info">
+		<a><xsl:attribute name="name"><xsl:value-of select="@ID"/></xsl:attribute></a>
+		<table border="0">
+			<tr>
+				<td><xsl:apply-templates select="ps:Title"/> </td><td width="20"></td><td width="50%"><b>Notes</b></td>
+			</tr>
+			<tr>
+				<td valign="top">
+					<table BORDER="1" CELLSPACING="0">
+						<tr><th>Constant</th><th>Name</th></tr>
+						<xsl:for-each select="ps:Constant">
+							<tr>
+								<td><xsl:apply-templates select="ps:Name"/> </td>
+								<td><xsl:apply-templates select="ps:Value"/> </td>
+							</tr>
+						</xsl:for-each>
+					</table>
+				</td>
+				<td></td>
+				<td valign="top">
+					<xsl:apply-templates select="ps:Notes"/>
+				</td>
+			</tr>
+		</table>
+	</xsl:template>
+	<xsl:template match="ps:GraphPadPrismFile">
+		<HTML>
+			<BODY>
+				<xsl:variable name="Chars" select="'ABCDEFGHIJKLMNOPQRSTUVWXYZ'"/>
+				<font color="#999999">
+					<p align="center">This file can be opened by <a href="http://www.graphpad.com">GraphPad</a> Prism (version 
+	<xsl:value-of select="@PrismXMLVersion"/> or later). </p></font><hr/>
+         This file contains <xsl:value-of select="count(ps:Table|ps:HugeTable|ps:Table1024)"/> data tables and 
+	<xsl:value-of select="count(ps:Info)+count(ps:Table|ps:HugeTable|ps:Table1024/ps:Info)"/> info tables:
+
+	<dir>
+					<xsl:for-each select="ps:Info">
+						<li>
+							<a>
+								<xsl:attribute name="href">#<xsl:value-of select="@ID"/></xsl:attribute>
+								<xsl:apply-templates select="ps:Title"/>
+							</a>
+						</li>
+					</xsl:for-each>
+					<xsl:for-each select="ps:Table|ps:HugeTable|ps:Table1024">
+						<li>
+							<a>
+								<xsl:attribute name="href">#<xsl:value-of select="@ID"/></xsl:attribute>
+								<xsl:apply-templates select="ps:Title"/>
+							</a>
+							<dir>
+								<xsl:for-each select="ps:Info">
+									<li>
+										<a>
+											<xsl:attribute name="href">#<xsl:value-of select="@ID"/></xsl:attribute>
+											<xsl:apply-templates select="ps:Title"/>
+										</a>
+									</li>
+								</xsl:for-each>
+							</dir>
+						</li>
+					</xsl:for-each>
+				</dir>
+				<hr/>
+				<xsl:apply-templates select="ps:Info"/>
+				<br/>
+				<hr/>
+				<br/>
+				<xsl:for-each select="ps:Table|ps:HugeTable|ps:Table1024">
+					<xsl:apply-templates select="ps:Title"/>
+					<a><xsl:attribute name="name"><xsl:value-of select="@ID"/></xsl:attribute></a>
+					<xsl:variable name="width" select="100 div count (*/ps:Subcolumn)"/>
+					<xsl:variable name="xFormat" select="./@XFormat"/>
+					<xsl:variable name="yFormat" select="./@YFormat"/>
+					<xsl:variable name="nRepl" select="./@replicates"/>
+					<xsl:variable name="isXAdvancedColumn" select="boolean(($xFormat='date' or $xFormat='time' or $xFormat='startenddate') and count(ps:XAdvancedColumn) &gt; 0)"/>
+					<xsl:variable name="isXAdvancedSubcol" select="boolean(($xFormat='startenddate') or count(ps:XAdvancedColumn/ps:Subcolumn/ps:Title) &gt; 0)"/>
+					<xsl:variable name="isXSubcol" select="boolean(($xFormat='error' or count(ps:XColumn/ps:Subcolumn/ps:Title) &gt; 0) and not ($isXAdvancedColumn))"/>
+					<xsl:variable name="isYSubcol" select="boolean(($yFormat='replicates'and ./@Replicates&gt;1) or &#xA;						 ($yFormat!='text'and $yFormat!='replicates') or &#xA;						count(ps:YColumn/ps:Subcolumn/ps:Title)&gt;0)"/>
+					<xsl:variable name="isYSubColNameCustom" select="boolean($isYSubcol and count(ps:SubColumnTitles)&gt;0)"/>
+					<TABLE BORDER="1" CELLSPACING="0">
+						<TR>
+							<xsl:for-each select="ps:RowTitlesColumn">
+								<TD align="center">
+									<xsl:attribute name="rowspan">
+										<xsl:if test="$isXSubcol or $isXAdvancedSubcol or $isYSubcol">2</xsl:if>
+									</xsl:attribute><BR/>
+								</TD>
+							</xsl:for-each>
+							<xsl:if test="not ($isXAdvancedColumn)">
+								<xsl:for-each select="ps:XColumn">
+									<TD align="center">
+										<xsl:attribute name="rowspan">
+											<xsl:if test="$isYSubcol and not($isXSubcol)">2</xsl:if>
+										</xsl:attribute>
+										<xsl:attribute name="colspan"><xsl:value-of select="./@Subcolumns"/></xsl:attribute>
+						 
+						<xsl:apply-templates select="ps:Title"/>
+										<xsl:if test="count(ps:Title)=0 or ps:Title=''">X-Title</xsl:if>				
+						 
+					</TD>
+								</xsl:for-each>
+							</xsl:if>
+							<xsl:if test="$isXAdvancedColumn">
+								<xsl:for-each select="ps:XAdvancedColumn">
+									<TD align="center">
+										<xsl:attribute name="rowspan">
+											<xsl:if test="$isYSubcol and not($isXAdvancedSubcol)">2</xsl:if>
+										</xsl:attribute>
+										<xsl:attribute name="colspan"><xsl:value-of select="./@Subcolumns"/></xsl:attribute>
+						 
+						<xsl:apply-templates select="ps:Title"/>
+										<xsl:if test="count(ps:Title)=0 or ps:Title=''">X-Title</xsl:if>				
+						 
+					</TD>
+								</xsl:for-each>
+							</xsl:if>
+							<xsl:for-each select="ps:YColumn">
+								<xsl:variable name="DefColName2" select="(position()-1) mod 26"/>
+								<xsl:variable name="DefColName1" select="(position()-1-$DefColName2) div 26"/>
+								<TD align="center">
+									<xsl:attribute name="colspan"><xsl:value-of select="./@Subcolumns"/></xsl:attribute>
+									<xsl:attribute name="rowspan">
+										<xsl:if test="($isXSubcol or $isXAdvancedSubcol) and not($isYSubcol)">2</xsl:if>
+									</xsl:attribute>
+					 
+					<xsl:apply-templates select="ps:Title"/>
+									<xsl:if test="count(ps:Title)=0 or ps:Title=''">
+										<xsl:value-of select="'Data Set-'"/>
+										<xsl:if test="$DefColName1 &gt; 0">
+											<xsl:value-of select="substring($Chars,$DefColName1,1)"/>
+										</xsl:if>
+										<xsl:value-of select="substring($Chars,$DefColName2+1,1)"/>
+									</xsl:if>
+					 				
+	   			</TD>
+							</xsl:for-each>
+						</TR>
+						<xsl:if test="$isXSubcol or $isXAdvancedSubcol or $isYSubcol">
+							<TR>
+								<xsl:if test="$isXSubcol">
+									<xsl:for-each select="ps:XColumn">
+										<xsl:for-each select="ps:Subcolumn">
+											<TD align="center"> 
+					 
+					<xsl:apply-templates select="ps:Title"/>
+												<xsl:if test="count(ps:Title)=0 or ps:Title=''">
+													<xsl:choose>
+														<xsl:when test="position()=1"><B>X</B></xsl:when>
+														<xsl:when test="position()=2"><B>Err.Bar</B></xsl:when>
+													</xsl:choose>
+												</xsl:if>				
+					 
+				</TD>
+										</xsl:for-each>
+									</xsl:for-each>
+								</xsl:if>
+								<xsl:if test="$isXAdvancedSubcol">
+									<xsl:for-each select="ps:XAdvancedColumn">
+										<xsl:for-each select="ps:Subcolumn">
+											<TD align="center"> 
+					 
+					<xsl:apply-templates select="ps:Title"/>
+												<xsl:if test="count(ps:Title)=0 or ps:Title=''">
+													<xsl:choose>
+														<xsl:when test="position()=1"><B>Starting Date</B></xsl:when>
+														<xsl:when test="position()=2"><B>Ending Date</B></xsl:when>
+													</xsl:choose>
+												</xsl:if>				
+					 
+				</TD>
+										</xsl:for-each>
+									</xsl:for-each>
+								</xsl:if>
+								<xsl:if test="$isYSubcol">
+									<xsl:for-each select="ps:YColumn">
+										<xsl:variable name="DefColName2" select="(position()-1) mod 26"/>
+										<xsl:variable name="DefColName1" select="(position()-1-$DefColName2) div 26"/>
+										<xsl:variable name="YColumnNdx" select="position()"/>
+										<xsl:for-each select="ps:Subcolumn">
+											<TD align="center">
+					 
+					<xsl:apply-templates select="ps:Title"/>
+												<xsl:if test="count(ps:Title)=0 or ps:Title=''">
+													<xsl:if test="$yFormat='replicates' or $yFormat='text'">
+														<B>
+															<xsl:if test="$DefColName1 &gt; 0">
+																<xsl:value-of select="substring($Chars,$DefColName1,1)"/>
+															</xsl:if>
+															<xsl:choose>
+																<xsl:when test="$isYSubColNameCustom">
+																	<xsl:variable name="subColCustomNamePos" select="position()"/>
+																	<xsl:for-each select="../../ps:SubColumnTitles/ps:Subcolumn">
+																		<xsl:if test="position()=$subColCustomNamePos">
+																			<xsl:choose>
+																				<xsl:when test="../../ps:SubColumnTitles/@OwnSet='1'">
+																					<xsl:variable name="DItemsCount" select="count(./ps:d)"/>
+																					<xsl:choose>
+																						<xsl:when test="$DItemsCount&lt;$YColumnNdx or ./ps:d[$YColumnNdx]=''">
+																							<xsl:value-of select="substring($Chars,$DefColName2+1,1)"/>:Y<xsl:value-of select="position()"/>
+																						</xsl:when>
+																						<xsl:otherwise>
+																							<xsl:apply-templates select="./ps:d[$YColumnNdx]"/>
+																						</xsl:otherwise>
+																					</xsl:choose>
+																				</xsl:when>
+																				<xsl:when test="../../ps:SubColumnTitles/@OwnSet='0'">
+																					<xsl:variable name="DItemsCount" select="count(./ps:d)"/>
+																					<xsl:choose>
+																						<xsl:when test="$DItemsCount&lt;1 or ./ps:d[1]=''">
+																							<xsl:value-of select="substring($Chars,$DefColName2+1,1)"/>:Y<xsl:value-of select="position()"/>
+																						</xsl:when>
+																						<xsl:otherwise>
+																							<xsl:apply-templates select="./ps:d[1]"/>
+																						</xsl:otherwise>
+																					</xsl:choose>
+																				</xsl:when>
+																				<xsl:otherwise>
+																					<xsl:apply-templates select="ps:d"/>
+																					<xsl:if test="ps:d=''">
+																						<xsl:value-of select="substring($Chars,$DefColName2+1,1)"/>:Y<xsl:value-of select="position()"/>
+																					</xsl:if>
+																				</xsl:otherwise>
+																			</xsl:choose>
+																		</xsl:if>
+																	</xsl:for-each>
+																</xsl:when>
+																<xsl:otherwise>
+																	<xsl:value-of select="substring($Chars,$DefColName2+1,1)"/>:Y<xsl:value-of select="position()"/>
+																</xsl:otherwise>
+															</xsl:choose>
+														</B>
+													</xsl:if>
+													<xsl:if test="$yFormat!='replicates' and $yFormat!='text'">
+														<xsl:if test="not($yFormat='replicates' or $yFormat='text')">
+															<xsl:if test="position()=1"><B>Mean</B></xsl:if>
+															<xsl:if test="position()!=1">
+																<xsl:choose>
+																	<xsl:when test="$yFormat='SD'">
+																		<B>SD</B>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='SE'">
+																		<B>SEM</B>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='CV'">
+																		<B>%CV</B>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='SDN'">
+																		<xsl:if test="position()=2"><B>SD</B></xsl:if>
+																		<xsl:if test="position()=3"><B>N</B></xsl:if>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='SEN'">
+																		<xsl:if test="position()=2"><B>SEM</B></xsl:if>
+																		<xsl:if test="position()=3"><B>N</B></xsl:if>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='CVN'">
+																		<xsl:if test="position()=2"><B>%CV</B></xsl:if>
+																		<xsl:if test="position()=3"><B>N</B></xsl:if>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='low-high'">
+																		<xsl:if test="position()=2"><B>+Error</B></xsl:if>
+																		<xsl:if test="position()=3"><B>-Error</B></xsl:if>
+																	</xsl:when>
+																	<xsl:when test="$yFormat='upper-lower-limits'">
+																		<xsl:if test="position()=2"><B>UpperLimit</B></xsl:if>
+																		<xsl:if test="position()=3"><B>LowerLimit</B></xsl:if>
+																	</xsl:when>
+																</xsl:choose>
+															</xsl:if>
+														</xsl:if>
+													</xsl:if>
+												</xsl:if>
+					 				
+	   			</TD>
+										</xsl:for-each>
+									</xsl:for-each>
+								</xsl:if>
+							</TR>
+						</xsl:if>
+						<TR>
+							<xsl:for-each select="ps:RowTitlesColumn/ps:Subcolumn">
+								<td valign="top" nowrap="1">
+									<xsl:attribute name="width"><xsl:value-of select="$width"/>%</xsl:attribute>
+									<xsl:apply-templates select="ps:d"/>
+									<xsl:if test="count(ps:d)=0"><br/></xsl:if>
+								</td>
+							</xsl:for-each>
+							<xsl:if test="not($isXAdvancedColumn)">
+								<xsl:for-each select="ps:XColumn/ps:Subcolumn">
+									<td valign="top" nowrap="1">
+										<xsl:attribute name="width"><xsl:value-of select="$width"/>%</xsl:attribute>
+										<xsl:apply-templates select="ps:d"/>
+										<xsl:if test="count(ps:d)=0"><br/></xsl:if>
+									</td>
+								</xsl:for-each>
+							</xsl:if>
+							<xsl:if test="$isXAdvancedColumn">
+								<xsl:for-each select="ps:XAdvancedColumn/ps:Subcolumn">
+									<td valign="top" nowrap="1">
+										<xsl:attribute name="width"><xsl:value-of select="$width"/>%</xsl:attribute>
+										<xsl:apply-templates select="ps:d"/>
+										<xsl:if test="count(ps:d)=0"><br/></xsl:if>
+									</td>
+								</xsl:for-each>
+							</xsl:if>
+							<xsl:for-each select="ps:YColumn/ps:Subcolumn">
+								<td valign="top" nowrap="1">
+									<xsl:attribute name="width"><xsl:value-of select="$width"/>%</xsl:attribute>
+									<xsl:apply-templates select="ps:d"/>
+									<xsl:if test="count(ps:d)=0"><br/></xsl:if>
+								</td>
+							</xsl:for-each>
+						</TR>
+					</TABLE>
+					<br/>
+					<xsl:apply-templates select="ps:Info"/>
+					<br/>
+					<hr/>
+					<br/>
+				</xsl:for-each>
+			</BODY>
+		</HTML>
+	</xsl:template>
+	<!--<xsl:template match="ps:d">
+	<xsl:choose>
+		<xsl:when test="@Excluded and string-length(text())" >
+		    <font color="#0000ee">
+	      		<xsl:apply-templates select="node()"/>*		
+		    </font>
+		</xsl:when>
+	    <xsl:otherwise>
+			<xsl:apply-templates select="node()"/>
+		</xsl:otherwise>
+	</xsl:choose>
+	<xsl:if test="position()!=last()"><br/></xsl:if>
+</xsl:template>-->
+	<xsl:template match="ps:d">
+		<xsl:choose>
+			<xsl:when test="@Excluded and string-length(text())">
+				<xsl:choose>
+					<xsl:when test="../../../@EVFormat='AsteriskAfterNumber'">
+						<font color="#0000ee">
+							<xsl:apply-templates select="node()"/>*
+						</font>
+					</xsl:when>
+					<xsl:when test="../../../@EVFormat='Blank'">
+					</xsl:when>
+					<xsl:otherwise>
+						<xsl:apply-templates select="node()"/>
+					</xsl:otherwise>
+				</xsl:choose>
+			</xsl:when>
+			<xsl:otherwise>
+				<xsl:apply-templates select="node()"/>
+			</xsl:otherwise>
+		</xsl:choose>
+		<xsl:if test="position()!=last()"><br/></xsl:if>
+	</xsl:template>
+	<xsl:template match="ps:Title">
+		<b><xsl:apply-templates select="node()"/></b>
+	</xsl:template>
+	<xsl:template match="node()">
+		<xsl:param name="DoNotUseBR" select="0"/>
+		<xsl:choose>
+			<xsl:when test="name()='BR' and $DoNotUseBR=1">
+				<div/>
+			</xsl:when>
+			<xsl:otherwise>
+				<xsl:copy>
+					<xsl:apply-templates select="node()">
+						<xsl:with-param name="DoNotUseBR" select="$DoNotUseBR"/>
+					</xsl:apply-templates>
+				</xsl:copy>
+			</xsl:otherwise>
+		</xsl:choose>
+	</xsl:template>
+	<xsl:template match="ps:Font">
+		<xsl:param name="DoNotUseBR" select="0"/>
+		<font>
+			<xsl:if test="@Size">
+				<xsl:attribute name="STYLE">font-size:<xsl:value-of select="@Size"/>pt</xsl:attribute>
+			</xsl:if>
+			<xsl:copy-of select="@*"/>
+			<xsl:apply-templates select="node()">
+				<xsl:with-param name="DoNotUseBR" select="$DoNotUseBR"/>
+			</xsl:apply-templates>
+		</font>
+	</xsl:template>
+	<xsl:template match="ps:LineStyles">
+		<div>
+			<xsl:if test="@align">
+				<xsl:attribute name="align"><xsl:value-of select="@align"/></xsl:attribute>
+			</xsl:if>
+			<xsl:if test="@spacing">
+				<xsl:variable name="sp" select="@spacing"/>
+				<xsl:attribute name="style">margin-bottom:<xsl:value-of select="(@spacing -100) div 5"/>pt</xsl:attribute>
+			</xsl:if>
+			<xsl:apply-templates select="node()">
+				<xsl:with-param name="DoNotUseBR" select="1"/>
+			</xsl:apply-templates>
+		</div>
+	</xsl:template>
+	<xsl:template match="ps:Notes">
+		<xsl:apply-templates select="node()">
+			<xsl:with-param name="DoNotUseBR" select="1"/>
+		</xsl:apply-templates>
+	</xsl:template>
+	<xsl:template match="/">
+		<HTML>
+			<BODY>
+				<xsl:apply-templates select="//ps:GraphPadPrismFile"/>
+			</BODY>
+		</HTML>
+	</xsl:template>
+</xsl:stylesheet>

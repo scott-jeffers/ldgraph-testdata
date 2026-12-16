@@ -1,0 +1,8 @@
+Public Domain Mark 1.0
+https://creativecommons.org/publicdomain/mark/1.0/
+
+Files marked with this license were published on Figshare with the "Public Domain"
+license, which Figshare records as the Creative Commons Public Domain Mark 1.0.
+The work is identified as free of known copyright restrictions. It may be copied,
+modified, distributed and performed, even for commercial purposes, without asking
+permission. Authors are still credited in manifest.csv and ATTRIBUTION.md.
