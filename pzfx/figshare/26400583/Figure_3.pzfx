@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?><GraphPadPrismFile PrismXMLVersion="5.00">
+<Created>
+<OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.3.1.350" Login="root" DateTime="2024-01-11T15:15:40-05:00"></OriginalVersion>
+<MostRecentVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.3.1.350" Login="root" DateTime="2024-02-05T10:44:39-05:00"></MostRecentVersion>
+</Created>
+<InfoSequence>
+<Ref ID="Info0" Selected="1"></Ref>
+</InfoSequence>
+<Info ID="Info0">
+<Title>Project info 1</Title>
+<Notes></Notes>
+<Constant><Name>Experiment Date</Name><Value>2024-01-11</Value></Constant>
+<Constant><Name>Experiment ID</Name><Value></Value></Constant>
+<Constant><Name>Notebook ID</Name><Value></Value></Constant>
+<Constant><Name>Project</Name><Value></Value></Constant>
+<Constant><Name>Experimenter</Name><Value></Value></Constant>
+<Constant><Name>Protocol</Name><Value></Value></Constant>
+</Info>
+
+<TableSequence Selected="1">
+<Ref ID="Table8" Selected="1"></Ref>
+<Ref ID="Table10"></Ref>
+</TableSequence>
+<Table ID="Table8" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>BMDN IL-1b (pg/ml)</Title>
+<RowTitlesColumn Width="1">
+<Subcolumn></Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="144" Decimals="3" Subcolumns="1">
+<Title>Apoa1+/+:  Control</Title>
+<Subcolumn>
+<d>81.434</d>
+<d>78.74</d>
+<d>79.315</d>
+<d>79.251</d>
+<d>69.661</d>
+<d>71.96</d>
+<d>68.487</d>
+<d>72.434</d>
+<d>101.304</d>
+<d>107.69</d>
+<d>105.7</d>
+<d>103.717</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="167" Decimals="3" Subcolumns="1">
+<Title>Apoa1+/+:  LPS+HDM</Title>
+<Subcolumn>
+<d>178.009</d>
+<d>241.461</d>
+<d>193.087</d>
+<d>134.559</d>
+<d>150.665</d>
+<d>166.118</d>
+<d>163.354</d>
+<d>165.462</d>
+<d>187.462</d>
+<d>199.942</d>
+<d>174.814</d>
+<d>145.075</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="136" Decimals="3" Subcolumns="1">
+<Title>Apoa1-/-:  Control</Title>
+<Subcolumn>
+<d>83.759</d>
+<d>74.545</d>
+<d>84.862</d>
+<d>80.727</d>
+<d>74.096</d>
+<d>75.109</d>
+<d>63.314</d>
+<d>63.026</d>
+<d>107.137</d>
+<d>104.267</d>
+<d>89.511</d>
+<d>95.427</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="160" Decimals="3" Subcolumns="1">
+<Title>Apoa1-/-:  LPS+HDM</Title>
+<Subcolumn>
+<d>291.555</d>
+<d>278.555</d>
+<d>221.279</d>
+<d>153.203</d>
+<d>322.877</d>
+<d>293.006</d>
+<d>229.661</d>
+<d>158.802</d>
+<d>173.34</d>
+<d>186.587</d>
+<d>225.761</d>
+<d>189.591</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table10" XFormat="none" TableType="OneWay" EVFormat="AsteriskAfterNumber">
+<Title>BMDN LDH (ng/ml)</Title>
+<RowTitlesColumn Width="1">
+<Subcolumn></Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="144" Decimals="2" Subcolumns="1">
+<Title>Apoa1+/+:  Control</Title>
+<Subcolumn>
+<d>15.08</d>
+<d>14.18</d>
+<d>14.59</d>
+<d>1.49</d>
+<d>3.12</d>
+<d>1.29</d>
+<d>4.63</d>
+<d>6.69</d>
+<d>16.19</d>
+<d>14.24</d>
+<d>2.64</d>
+<d>2.84</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="167" Decimals="2" Subcolumns="1">
+<Title>Apoa1+/+:  LPS+HDM</Title>
+<Subcolumn>
+<d>19.18</d>
+<d>15.32</d>
+<d>2.96</d>
+<d>2.55</d>
+<d>4.84</d>
+<d>4.09</d>
+<d>3.99</d>
+<d>4.31</d>
+<d>27.75</d>
+<d>8.38</d>
+<d>4.63</d>
+<d>4.8</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="136" Decimals="2" Subcolumns="1">
+<Title>Apoa1-/-:  Control</Title>
+<Subcolumn>
+<d>2.83</d>
+<d>5.81</d>
+<d>2.13</d>
+<d>3.34</d>
+<d>7.55</d>
+<d>12.45</d>
+<d>5.18</d>
+<d>2.37</d>
+<d>2.85</d>
+<d>3.34</d>
+<d>6.43</d>
+<d>9.93</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="160" Decimals="2" Subcolumns="1">
+<Title>Apoa1-/-:  LPS+HDM</Title>
+<Subcolumn>
+<d>7.37</d>
+<d>2.29</d>
+<d>4.83</d>
+<d>4.74</d>
+<d>4.53</d>
+<d>5.28</d>
+<d>10.68</d>
+<d>3.88</d>
+<d>4.76</d>
+<d>5.21</d>
+<d>19.28</d>
+<d>13.75</d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--Analyses, graphs and layouts as compressed binary. Don&apos;t edit this part of the file.-->
+
+<Template dt:dt="bin.base64" xmlns:dt="urn:schemas-microsoft-com:datatypes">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
++KItIqL8BwAA//8DAIa/dYs=</Template></GraphPadPrismFile>

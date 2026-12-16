@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GraphPadPrismFile xmlns="http://graphpad.com/prism/Prism.htm" PrismXMLVersion="5.00">
+<Created>
+<OriginalVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.3.1.471" Login="Jamezq" DateTime="2024-01-04T10:16:12-08:00"/>
+<MostRecentVersion CreatedByProgram="GraphPad Prism" CreatedByVersion="9.3.1.471" Login="Jamezq" DateTime="2024-09-25T16:30:47-08:00"/>
+</Created>
+<InfoSequence>
+<Ref ID="Info0"/>
+<Ref ID="Info1" Selected="1"/>
+</InfoSequence>
+<Info ID="Info0">
+<Title>Project info 1</Title>
+<Notes/>
+<Constant><Name>Experiment Date</Name><Value>2022-11-21</Value></Constant>
+<Constant><Name>Experiment ID</Name><Value/></Constant>
+<Constant><Name>Notebook ID</Name><Value/></Constant>
+<Constant><Name>Project</Name><Value/></Constant>
+<Constant><Name>Experimenter</Name><Value/></Constant>
+<Constant><Name>Protocol</Name><Value/></Constant>
+</Info>
+
+<Info ID="Info1">
+<Title>Project info 1</Title>
+<Notes/>
+<Constant><Name>Experiment Date</Name><Value>2022-11-21</Value></Constant>
+<Constant><Name>Experiment ID</Name><Value/></Constant>
+<Constant><Name>Notebook ID</Name><Value/></Constant>
+<Constant><Name>Project</Name><Value/></Constant>
+<Constant><Name>Experimenter</Name><Value/></Constant>
+<Constant><Name>Protocol</Name><Value/></Constant>
+</Info>
+
+<TableSequence>
+<Ref ID="Table116"/>
+<Ref ID="Table81"/>
+<Ref ID="Table140"/>
+<Ref ID="Table142"/>
+<Ref ID="Table144"/>
+<Ref ID="Table146"/>
+<Ref ID="Table150"/>
+<Ref ID="Table126"/>
+<Ref ID="Table128"/>
+<Ref ID="Table130" Selected="1"/>
+<Ref ID="Table132"/>
+</TableSequence>
+<Table ID="Table116" XFormat="none" YFormat="SDN" TableType="TwoWay" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_16-44h for Graph</Title>
+<RowTitlesColumn Width="237">
+<Subcolumn>
+<d><I>rpm-1</I>; GFP::TLN-1 + mecDEG 44h</d>
+<d><I>rpm-1</I>; GFP::TLN-1 + mecDEG 31h</d>
+<d><I>rpm-1</I>; GFP::TLN-1 + mecDEG 24h</d>
+<d><I>rpm-1</I>; GFP::TLN-1 + mecDEG 16h</d>
+<d/>
+<d>GFP::TLN-1 + mecDEG 44h</d>
+<d>GFP::TLN-1 + mecDEG 31h</d>
+<d>GFP::TLN-1 + mecDEG 24h</d>
+<d>GFP::TLN-1 + mecDEG 16h</d>
+<d/>
+<d><I>rpm-1</I> + mecDEG 44h</d>
+<d><I>rpm-1</I> + mecDEG 31h</d>
+<d><I>rpm-1</I> + mecDEG 24h</d>
+<d><I>rpm-1</I> + mecDEG 16h</d>
+<d/>
+<d>GFP::TLN-1 (control) 44h</d>
+<d>GFP::TLN-1 (control) 31h</d>
+<d>GFP::TLN-1 (control) 24h</d>
+<d>GFP::TLN-1 (control) 16h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="243" Decimals="4" Subcolumns="3">
+<Title>Failed Termination</Title>
+<Subcolumn>
+<d>-63.79</d>
+<d>-47.62</d>
+<d>-26.67</d>
+<d>-18.18</d>
+<d/>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d/>
+<d>-95.65</d>
+<d>-97.83</d>
+<d>-100</d>
+<d>-100</d>
+<d/>
+<d>-4.65</d>
+<d>-20.75</d>
+<d>-32.35</d>
+<d>-46.67</d>
+</Subcolumn>
+<Subcolumn>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+</Subcolumn>
+<Subcolumn>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+</Subcolumn>
+</YColumn>
+<YColumn Width="306" Decimals="4" Subcolumns="3">
+<Title>Premature Termination</Title>
+<Subcolumn>
+<d>12.07</d>
+<d>23.81</d>
+<d>16.67</d>
+<d>51.52</d>
+<d/>
+<d>76.6</d>
+<d>74.47</d>
+<d>78.13</d>
+<d>83.33</d>
+<d/>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d>0</d>
+<d/>
+<d>2.33</d>
+<d>1.89</d>
+<d>5.88</d>
+<d>3.33</d>
+</Subcolumn>
+<Subcolumn>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+</Subcolumn>
+<Subcolumn>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+<d/>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table81" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_16h_GFP::TLN-1 and rpm-1</Title>
+<RowTitlesColumn Width="151">
+<Subcolumn>
+<d>wt 16h</d>
+<d>rpm-1 + mecDEG 16h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>14</d>
+<d>24</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="15" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>16</d>
+<d>1</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table140" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_16h_rpm-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="214">
+<Subcolumn>
+<d>rpm-1 + mecDEG 16h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 16h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>24</d>
+<d>6</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="2" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>1</d>
+<d>27</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table142" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_24h_rpm-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="214">
+<Subcolumn>
+<d>rpm-1 + mecDEG 24h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 24h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>23</d>
+<d>8</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="2" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>0</d>
+<d>22</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table144" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_31h_rpm-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="229">
+<Subcolumn>
+<d>rpm-1 + mecDEG 31h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 31h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>45</d>
+<d>30</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="2" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>1</d>
+<d>33</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table146" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_44h_rpm-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="214">
+<Subcolumn>
+<d>rpm-1 + mecDEG 44h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 44h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>44</d>
+<d>37</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="2" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>2</d>
+<d>21</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table150" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Failed Termination_16h and 44h_rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="214">
+<Subcolumn>
+<d>rpm-1; GFP::TLN-1 + mecDEG 16h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 44h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="107" Decimals="2" Subcolumns="1">
+<Title>Failed termination</Title>
+<Subcolumn>
+<d>6</d>
+<d>37</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="124" Decimals="2" Subcolumns="1">
+<Title>not failed termination</Title>
+<Subcolumn>
+<d>27</d>
+<d>21</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table126" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Premature Term_16h_GFP::TLN-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<RowTitlesColumn Width="214">
+<Subcolumn>
+<d>tln-1 16h</d>
+<d>rpm-1; GFP::TLN-1 + mecDEG 16h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="130" Decimals="2" Subcolumns="1">
+<Title>premature termination</Title>
+<Subcolumn>
+<d>25</d>
+<d>17</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="152" Decimals="15" Subcolumns="1">
+<Title>not premature termination</Title>
+<Subcolumn>
+<d>5</d>
+<d>16</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table128" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Premature Term_24h_GFP::TLN-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<FloatingNote ID="Sticky116" Auto="1" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky152" Auto="0" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky153" Auto="0" Color="Gray" Left="991" Top="714" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Helvetica">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="81">
+<Subcolumn>
+<d>tln-1 24h</d>
+<d>double 24h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="130" Decimals="2" Subcolumns="1">
+<Title>premature termination</Title>
+<Subcolumn>
+<d>25</d>
+<d>5</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="152" Decimals="15" Subcolumns="1">
+<Title>not premature termination</Title>
+<Subcolumn>
+<d>7</d>
+<d>25</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table130" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Premature Term_31h_GFP::TLN-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<FloatingNote ID="Sticky117" Auto="1" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky154" Auto="0" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky155" Auto="0" Color="Gray" Left="991" Top="714" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Helvetica">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="81">
+<Subcolumn>
+<d>tln-1 31h</d>
+<d>double 31h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="130" Decimals="2" Subcolumns="1">
+<Title>premature termination</Title>
+<Subcolumn>
+<d>35</d>
+<d>15</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="152" Decimals="15" Subcolumns="1">
+<Title>not premature termination</Title>
+<Subcolumn>
+<d>12</d>
+<d>48</d>
+</Subcolumn>
+</YColumn>
+</Table>
+<Table ID="Table132" XFormat="none" TableType="Contingency" EVFormat="AsteriskAfterNumber">
+<Title>Figure 7G_Premature Term_44h_GFP::TLN-1 + mecDEG and rpm-1; GFP::TLN-1 + mecDEG</Title>
+<FloatingNote ID="Sticky119" Auto="1" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky156" Auto="0" Color="Gray" Left="1005" Top="712" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Arial">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Arial"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Arial"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Arial"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<FloatingNote ID="Sticky157" Auto="0" Color="Gray" Left="991" Top="714" Width="441" Height="190" ScrWidth="3840" ScrHeight="1080" ScrDPI="96">
+
+<Font Color="#000000" Face="Helvetica">In a contingency table the rows denote treatment or exposure and the </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>columns denote alternative outcomes. Each value is the actual number </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>of subjects, objects or events. Thus all values must be positive </Font>
+<Font Color="#000000" Face="Helvetica"><BR/>integers or zero. Negative numbers and fractions cannot be entered.</Font>
+</FloatingNote>
+
+<RowTitlesColumn Width="81">
+<Subcolumn>
+<d>tln-1 44h</d>
+<d>double 44h</d>
+</Subcolumn>
+</RowTitlesColumn>
+<YColumn Width="130" Decimals="2" Subcolumns="1">
+<Title>premature termination</Title>
+<Subcolumn>
+<d>36</d>
+<d>7</d>
+</Subcolumn>
+</YColumn>
+<YColumn Width="152" Decimals="15" Subcolumns="1">
+<Title>not premature termination</Title>
+<Subcolumn>
+<d>11</d>
+<d>51</d>
+</Subcolumn>
+</YColumn>
+</Table>
+
+<!--Analyses, graphs and layouts as compressed binary. Don't edit this part of the file.-->
+
+<Template xmlns:dt="urn:schemas-microsoft-com:datatypes" dt:dt="bin.base64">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
+mx0e82bJZMH61sj6xijpwAfky60Mt1Oud5fyZZr1KXjcz+dDbkNuh3z4mQzvQrxwf3v3Pki/
+X5GvFHigTc/J/siRI/R4MPnJRQfvBxw4cKm4j9vt7PPnJyhsM8RnkH1VBQcOXPLuE+S0x35E
+685B6Qx+wA/4Sd6PIVtVQbZCSYEf8JNOK7JBKwI/4KeXrcgO4zxw4NIc5/FWlAetCBy4XrYi
+B7QicOB62YryoRWBA5eW+zjcHr5RB0uMtdO+o0+c077oP0jXeiNfIOInMGjn4TmGD75GHnca
+zNsZXlZgw5dXXtO47lMc6cUVCF3720/Of2Xpy+FhY+Zd8kXBqPpVb47z/tdZo2qfGH753JMK
+izfOXzkz/NA1B72+N4efMeLY13/Y2fJF6cadz8383rPDFu3fWXNi4KVftX3w+guff23KjMde
+UNC+sap707deOuPD55+9OeT9n1LXqq67PrIV/Wv9GzvmjkVPtbz4hrLr4v8buv1Pt/69/MCD
+8x/4XtnvtoUPtwdvv2n/2d/4zit/adhcV/S96AuRFevOPPm8dv/Qhkje0QUL5n9iu/LX77d+
+Z1vXpQud32v+3Rsn/eaE/1BOe+yLG/1/f6zxR/s/fHJW5NehyAs//uyLZ3a8e/G2Cc99/aaD
+L82ZWb16RdXL7/zVdf1TX+wY8Yu8d0+59P71k38a/Y+Lr/V8rl7yb+8c3PTboevu2PDblv/1
+vHbN3n++3tZ8zy82f33C9o27/vLjmhOfOPTFxH8/PGzzxze+srPpS4cqvrH0iU+a7PsfKVef
+qh5+ffmXP/ndL0b57/zwld/+7MZ7ozOfWXzzPyPf/Q/bh/W/+GfgH5M33PKHWbP8N1YPe3ZS
+28wt117yxQ3jP+twL5py16Hw/1zy0z9uOLL9Dx7P+bfM3/GDg/Orb58/ZG75mA8byot8C351
+yyX32ic89ukvqyY++ePbP/njy//55+9ffukvJq+54/Wj78y/56xlVwz95qkvnPX216+579YF
+37lu3cv/b82zi2/dU/zb1f/s/kn3WxMfrW+5fcbILb/qWj7jLy89/rn/H9q/8xe91Pn5OyM6
+nXc6VkaaV5eHq9tVVnlI9Tmz8bqWjVG3j629xx1fiDKMYLFX5sLi2nukXGrYiu+kfJ6lBFY8
+7FjLVrKjVjlWhg7hWJtgWyy0WWOCLUktUxNsi5FLcSnvlbzhqlYiSmfJFtdZylnKvpK7yEoM
+4Z4wnujMYDxhxmQWndUE22RgPA23m1juGDWDPd007d4fkNkUiWzNWyhGH5a4lBcrn3cVl0aU
+PZWrXCeVnqW0V16f8wX/65FawTv6uuArw1v1bMayikiJJRTBgQMHDhw40SUiFKGEwIFL3pkT
+ilAu4MAdz72CGaEI5QIOXDqtyAatCBy4XrYiO7QicOB62YryoBWBA9fLVuSAVgQOXC9bUT60
+InDg0nKEUDS4xHMLfoM0hvBneP8vlTCEn04/49XGSEPDta/8uPPwHd9YebJjdX7oBy/85Acj
+JlSsXnHhhMgjHz5U9eGH7414AZ33P6rvpPq8YieO+IEf1VbPyHvwlnEHh1yz8W9n/3zJWZ6b
+Nk2bsuTx7SdfYVuyEZVumvb64+qykt31V3c8tPJW5xmRxrtmvj/ioQcr8u5e/sGD6hOOtv2/
+LX167Jrnq8585qI1S8uWXzWq46ZXfrnhNv+KYEXVXV97sOJ915tTb5vfcnWkedmWsr/91z9+
+9uoZO658TfH/7aozX3nV9svvfGvhOUfmNFWOQ3tsH+8hZFx1OKSTcYSgiv15dJMfQyclhICP
+M+XjiNMWOiNlo8RQqR7222cqugqtRuvRSHQn5Xw0d3CuefT8+sE5CLXPnhpeTxGkexEyVjUP
+/8o/619vK+udvMY2U+Zo/rUbIq1N6yPNUfe8xmgEtdBvZT4f0jwq1GNZrMfF87A3+iyaJ5V6
+Ivle2hKNXN7SclUPLzbqpcCoObG37fR2aUwykdZYP3nUT6EWRbRlVcu62PsOep9eYNdvRlWG
+XW32D//6v6dd/VnlaWblZ7TjEKvoClT0wVPR74OKnkZFt7WHM6D2KeH/DwAA//8DAE5J
+nxc=</Template></GraphPadPrismFile>
