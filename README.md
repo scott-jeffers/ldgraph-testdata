@@ -3,7 +3,8 @@
 Real GraphPad Prism files (`.pzfx` and `.prism`) for testing LDGraph's import and export.
 Every file comes from a public source with a license that allows redistribution
 (MIT, BSD, Apache-2.0, CC0, Public Domain Mark, CC-BY, CC-BY-SA, GPL). Nothing under a NonCommercial or NoDerivatives
-license, nothing without a license, and none of GraphPad's own sample files.
+license, nothing without a license, none of GraphPad's own sample files, and no files that carry
+GraphPad's tutorial sticky notes (see [Removed files](#removed-files)).
 
 - `manifest.csv` / `manifest.json`: one row per file with source URL, license, copyright holder,
   table types, Prism version that created and last saved it, size and SHA-256.
@@ -61,3 +62,10 @@ Things worth knowing when writing tests:
 - Zenodo blocks cloud networks, so its files were downloaded on a desktop and checked against
   Zenodo's md5. Three Zenodo `.prism` files turned out to be PRISM model-checker source, not
   GraphPad, and were dropped.
+
+## Removed files
+
+On Dec 16, 2026, 71 files (the list is in `REMOVED.txt`) were taken out of the collection and the
+manifest because they contained sticky notes from Prism's built-in templates: GraphPad's own tutorial
+text and help links, which the uploaders' open licenses don't cover. The coverage tables above count
+files before this removal. The collection now holds 642 files.
